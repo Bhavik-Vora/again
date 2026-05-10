@@ -1,0 +1,1 @@
+{"root":["./src/db.ts","./src/helper.ts","./src/index.ts","./src/algorithms/firstalgo.ts","./src/algorithms/secondalgo.ts","./src/algorithms/thirdalgo.ts","./src/models/schema.ts","./src/routes/route.ts"],"version":"6.0.3"}
