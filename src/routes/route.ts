@@ -1,7 +1,8 @@
 import express, { type Request, type Response } from "express";
-import { firstAlgo } from "@mongodb-js/algorithms/firstAlgo.js";
-import { secondAlgo } from "@mongodb-js/algorithms/secondAlgo.js";
-import { isPrimeThird } from "@mongodb-js/algorithms/thirdAlgo.js";
+import { firstAlgo } from "../Algorithms/firstAlgo.js";
+import { secondAlgo } from "../Algorithms/secondAlgo.js";
+import { isPrimeThird } from "../Algorithms/thirdAlgo.js";
+
 
 const methods = {
   trial: firstAlgo,
